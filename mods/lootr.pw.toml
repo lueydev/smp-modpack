@@ -1,0 +1,13 @@
+name = "Lootr"
+filename = "lootr-fabric-26.4-1.26.43.126.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/rl0d9B7P/lootr-fabric-26.4-1.26.43.126.jar"
+hash-format = "sha512"
+hash = "6e25c6ba0f659a8f536edb0f0435b092c30a38ae6a8053addf441d11d453ec352c0bc5df46edf9fc9976d783a4cab1e1d916e9981acdd22bdba1ff733f13cedd"
+
+[update]
+[update.modrinth]
+mod-id = "EltpO5cN"
+version = "rl0d9B7P"

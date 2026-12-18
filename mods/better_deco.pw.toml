@@ -1,0 +1,13 @@
+name = "BetterDeco: Vanilla Furniture Mod"
+filename = "better_deco-fabric-26.4-2.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sy1IDiHR/versions/a5HciQkb/better_deco-fabric-26.4-2.0.7.jar"
+hash-format = "sha512"
+hash = "87e6fd5ce3d2aafbf7a75fbf3df2a815a234ecdb97eb8783f373530018e891a379f068ea19f8b4dafe07a5d5603c889a8f1956df07f2841e3960a2b4d0ca4fb6"
+
+[update]
+[update.modrinth]
+mod-id = "Sy1IDiHR"
+version = "a5HciQkb"

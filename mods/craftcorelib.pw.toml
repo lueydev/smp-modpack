@@ -1,0 +1,13 @@
+name = "CraftCoreLIB"
+filename = "craftcorelib-fabric-26.4-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dLT41D5r/versions/EmZJ6QTL/craftcorelib-fabric-26.4-1.2.1.jar"
+hash-format = "sha512"
+hash = "2ac49b4117430911ac29bc0625e93ffb80043f6c22b398779270dbf8f2f40fe6c8b5dc812bc5a69ea6ae4b7064d84d10e24902e4ad62b48498adb8b2f8fc8896"
+
+[update]
+[update.modrinth]
+mod-id = "dLT41D5r"
+version = "EmZJ6QTL"
