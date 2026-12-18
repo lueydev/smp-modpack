@@ -1,12 +1,12 @@
 name = "NoucModpack"
 author = "Lueydev"
-version = "1.0.0"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3c6c671cffb9eacffcad9001b32f3ffb44aca4bf78f4c6f4cf1e1a6ffb1979be"
+hash = "9deb5ad20377d501bbce3606a0e14787ee50d34e23f9a6f95ac1671bbd31667b"
 
 [versions]
 fabric = "0.20.1"

@@ -1,6 +1,6 @@
 name = "Just Enough Items (JEI)"
 filename = "jei-26.4-fabric-32.5.0.12.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/2ROg0J6d/jei-26.4-fabric-32.5.0.12.jar"

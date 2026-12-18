@@ -1,0 +1,13 @@
+name = "Image2Map"
+filename = "image2map-0.16.0+26.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/13RpG7dA/versions/q166PNxb/image2map-0.16.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "d78d1c850a53dd9a4cec60c2dc3ac27bac4f136a590cc222f2637f3c7d399866453a52e96a31480a1acf681f5d1330bad93367c7d4db8db6754e2fe868d7b5fd"
+
+[update]
+[update.modrinth]
+mod-id = "13RpG7dA"
+version = "q166PNxb"

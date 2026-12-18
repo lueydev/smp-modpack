@@ -1,0 +1,13 @@
+name = "Polymer"
+filename = "polymer-bundled-0.19.1+26.4.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/xGdtZczs/versions/OquOpVc8/polymer-bundled-0.19.1%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "7e61f6bb7bfa8c02de8d23485debdb1943c5899dbff00ba471c076a71187bc70cd7caf94e86c4d445380a7ab72f477e8eb0f715f8fecf6c0f630c8de1234db0f"
+
+[update]
+[update.modrinth]
+mod-id = "xGdtZczs"
+version = "OquOpVc8"

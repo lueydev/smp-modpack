@@ -1,0 +1,13 @@
+name = "Creeper Griefing Off"
+filename = "creeper-griefing-off-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/cN5JsPR0/versions/59pBSmRG/creeper-griefing-off-1.0.0.jar"
+hash-format = "sha512"
+hash = "6f6e78aa39b3d22a3612041b162a1db6d084ce526234febec317336e4534e0eba6278bd7d79ddcbfaf11e9423915ffb1e401721a626ac0a76b416675271d889f"
+
+[update]
+[update.modrinth]
+mod-id = "cN5JsPR0"
+version = "59pBSmRG"

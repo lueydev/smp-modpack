@@ -1,0 +1,13 @@
+name = "FallingTree"
+filename = "FallingTree-26.4-25.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Fb4jn8m6/versions/H1fmWfMa/FallingTree-26.4-25.jar"
+hash-format = "sha512"
+hash = "8f646fe0b3c8d0e76e60e96e35e3e638fb62190f2e200306733155f33597411e1ce2ea8ad6dd3fdf1a168bd3830f44632ea95864d2e6e6cb21e2fda279cd86ac"
+
+[update]
+[update.modrinth]
+mod-id = "Fb4jn8m6"
+version = "H1fmWfMa"

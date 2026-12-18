@@ -1,0 +1,13 @@
+name = "NetherPortalFix"
+filename = "netherportalfix-fabric-26.4-26.4.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/nPZr02ET/versions/o3JZ1Lyk/netherportalfix-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "543559b67e7c407f8a6791e6a557a6b92a8eba9adf4c1d39edaad9ab9e619474d55abde4277aebe55a2bf9c9380a4647b5c0f8bac53e369893f61ee252ec798f"
+
+[update]
+[update.modrinth]
+mod-id = "nPZr02ET"
+version = "o3JZ1Lyk"

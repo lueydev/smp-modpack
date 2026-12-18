@@ -1,6 +1,6 @@
 name = "Text Placeholder API"
 filename = "placeholder-api-3.3.0+26.4.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/eXts2L7r/versions/JQNA7QrS/placeholder-api-3.3.0%2B26.4.jar"

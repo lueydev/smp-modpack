@@ -6,8 +6,23 @@ hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "7cc11b0f37971611be2cde18ca1cda955b49c4a57c37ccdbc99099df57db966f"
+metafile = true
+
+[[files]]
 file = "mods/create-beta.pw.toml"
 hash = "c198ff7e0171aa17f0588e5284df579c472e898b41f29e98828c2fa4548afb6f"
+metafile = true
+
+[[files]]
+file = "mods/creeper-griefing-off.pw.toml"
+hash = "22916b0e7989b5ba7410a6cbc32c16544b57ef35c582bb7350c8259b7099183c"
+metafile = true
+
+[[files]]
+file = "mods/double-doors.pw.toml"
+hash = "ff797cacbc4a8ec66199336c11e4e18e7649e6f8e9518a9d1fca7e0636d38d8a"
 metafile = true
 
 [[files]]
@@ -18,6 +33,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "8e95af7846a17b79c449a7e4770bd2096ce43e743c82dd4b294123bb182703ab"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "fd8fb4d405d44b4eb2b85230822b72118228e72857ec6abedbc880590e518475"
 metafile = true
 
 [[files]]
@@ -32,7 +52,12 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "431a9d8f469a29d86b62fd13d5c7118d688b2764f503a9c11bd3424a50412a31"
+hash = "6e944e0b17fe8d1ec926474249a35416c713b32a2fe65be6c15e003bdaca91d9"
+metafile = true
+
+[[files]]
+file = "mods/image2map.pw.toml"
+hash = "37034b05803a2f478c2253f0061e736d21dcc9cda7539057212e0cdc34f676a1"
 metafile = true
 
 [[files]]
@@ -46,13 +71,23 @@ hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "41357d2787fcee0c6752774f993f5789fa27e8fe5fef0338cf2a73040f434286"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
-hash = "1fa4523bd93f4d86dac4000cc5e75ad72ac444a7b6112934474e5118566544eb"
+hash = "9bd9688853baecf6026301bb35db75329a40f742589b11604dcdbd7d43f412e3"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e9eb2700adbae9f70ba893ee234b8a97843485118ba17e7903ad4fadf17cec07"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "028d7cf4a3134d5b3a6c54b100f74a6c1e8a473248a49f276e23dfd5fd794150"
+hash = "b95169c2e6831ba234a4470d42e95fb8670c695eb7e9b50cdf69ae7f34ec1512"
 metafile = true
 
 [[files]]
@@ -61,8 +96,18 @@ hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
 metafile = true
 
 [[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "8f5fb3b2bbe9e36e874fd57a7ce2e2ded5ae76871e6297a841ebd4cab50134c2"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
-hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+hash = "9ce5ae3c326ff9f13b09cf0d2903dad7af302be2be3764594037a0b1a512b1ec"
+metafile = true
+
+[[files]]
+file = "mods/polymer.pw.toml"
+hash = "9b37b143381a121756205eb8bfb5b4e7ad87045154f878a1e81d91285bee79fe"
 metafile = true
 
 [[files]]
@@ -71,8 +116,28 @@ hash = "239d419676063e3c82facfa9c4274585ced4e8369160804f5c78eb518694eb38"
 metafile = true
 
 [[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "aa7fc13332bf86c18438618b6957254408a101a7e4a6e3306e3caf293e3f8f12"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "65889a21a4bfb79c4c0a98f442477b9f27f8b8069adc751d3c2e1edddc0ff813"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer.pw.toml"
+hash = "106c089fcf188eec71f174f528efcd1c4b1b44f91dbe7a6c3b38459087611a6d"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
 metafile = true
 
 [[files]]
@@ -83,6 +148,16 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "0ce76fafc90ba213a4a142f3dec3136e2ec90565b1c72c9d8fd402a378646eed"
+metafile = true
+
+[[files]]
+file = "mods/universal-graves.pw.toml"
+hash = "78ba137f63d2d1df30f9f0bad18eeed38af5990abc7dfcc9f24c13ad75493911"
+metafile = true
+
+[[files]]
+file = "mods/vanilla-refresh.pw.toml"
+hash = "cc0fc3acd70534cd121b22867f265f21cb56ec6c1577dc1c0ce81e76620268e6"
 metafile = true
 
 [[files]]

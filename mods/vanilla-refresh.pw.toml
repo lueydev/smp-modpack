@@ -1,0 +1,13 @@
+name = "Vanilla Refresh"
+filename = "vanilla-refresh-1.4.33.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/gWO6Zqey/versions/U5vsfwe5/vanilla-refresh-1.4.33.jar"
+hash-format = "sha512"
+hash = "62b19d3d533fd3359b43290c94b4a3403f009e93109aa21c79f935a4924693c896fba903030e08909a99fd804235ef47378ea3c533b1e71084dd4d46d143d55c"
+
+[update]
+[update.modrinth]
+mod-id = "gWO6Zqey"
+version = "U5vsfwe5"

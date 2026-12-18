@@ -1,0 +1,13 @@
+name = "Double Doors"
+filename = "doubledoors-26.4.0-7.5.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/O14t404P/doubledoors-26.4.0-7.5.jar"
+hash-format = "sha512"
+hash = "c6130f7412f1a8113857d471f77d7d98d75702a2ec0f913bac7ade2a5a088cb9036cac2e55e99a3eeb236f73ff05fcaba0017c9dadc19d4464871bf882373779"
+
+[update]
+[update.modrinth]
+mod-id = "JrvR9OHr"
+version = "O14t404P"

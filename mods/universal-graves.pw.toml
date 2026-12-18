@@ -1,0 +1,13 @@
+name = "Universal Graves"
+filename = "graves-3.14.1+26.4.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/yn9u3ypm/versions/PNVLlaQv/graves-3.14.1%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "e1992b11fe2f77ac585974cf43888d58b4f389408ecad3c52ae5212487392f8973610953e4379f9d4704eb7a92103ee926e9bb87c828cb64a95649f5f6b09f83"
+
+[update]
+[update.modrinth]
+mod-id = "yn9u3ypm"
+version = "PNVLlaQv"
