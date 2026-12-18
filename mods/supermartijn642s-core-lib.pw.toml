@@ -1,0 +1,13 @@
+name = "SuperMartijn642's Core Lib"
+filename = "supermartijn642corelib-1.1.28.1-fabric-mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/1su3Gkfi/supermartijn642corelib-1.1.28.1-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "87aca4abd5cd69da738dcf18909143aa2b9dd3146b80de6470be9f8543e21008e70ef373271bd80c293426ac41224f821ad4a0fdec1e81959fa74c6af7cbfc3b"
+
+[update]
+[update.modrinth]
+mod-id = "rOUBggPv"
+version = "1su3Gkfi"

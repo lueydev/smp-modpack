@@ -1,0 +1,13 @@
+name = "Waystones"
+filename = "waystones-fabric-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/FZJWE5Zn/waystones-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "cd6d7e4456c5114477734e06c7e3ff0c5d640923295b5f94dfc7f5990cd0cd8fa77173b708feef1dfd1cc9f28ab49233f1618a9c310204b4cd354128e8401f70"
+
+[update]
+[update.modrinth]
+mod-id = "LOpKHB2A"
+version = "FZJWE5Zn"

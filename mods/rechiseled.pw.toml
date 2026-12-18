@@ -1,0 +1,13 @@
+name = "Rechiseled"
+filename = "rechiseled-1.3.0-fabric-mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B0g2vT6l/versions/ww8krQZe/rechiseled-1.3.0-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "7b3ea28f1891cb4cb29007b9479d787eaa84f86d71b595430e8cf2d063087db81bd05e35fa9e46ae393aa3eac0d40875249360ead67d5755e370777891abe486"
+
+[update]
+[update.modrinth]
+mod-id = "B0g2vT6l"
+version = "ww8krQZe"

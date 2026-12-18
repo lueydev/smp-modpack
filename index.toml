@@ -1,0 +1,91 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
+metafile = true
+
+[[files]]
+file = "mods/create-beta.pw.toml"
+hash = "c198ff7e0171aa17f0588e5284df579c472e898b41f29e98828c2fa4548afb6f"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "8e95af7846a17b79c449a7e4770bd2096ce43e743c82dd4b294123bb182703ab"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "891734e9fca3de9378ee09ae194d113ac7af8e96c4e0dc36de71f82d6a78b758"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "431a9d8f469a29d86b62fd13d5c7118d688b2764f503a9c11bd3424a50412a31"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "1fa4523bd93f4d86dac4000cc5e75ad72ac444a7b6112934474e5118566544eb"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "028d7cf4a3134d5b3a6c54b100f74a6c1e8a473248a49f276e23dfd5fd794150"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "239d419676063e3c82facfa9c4274585ced4e8369160804f5c78eb518694eb38"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "8ea4631a251f87f1592be119333bd787ead34a939bd16427e9d0320b4a56d7a5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "0ce76fafc90ba213a4a142f3dec3136e2ec90565b1c72c9d8fd402a378646eed"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "f6fc8da5bc8cf36eeac51452267d8206d4e769011e67196cd050c7336b28e8d3"
+metafile = true

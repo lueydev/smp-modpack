@@ -1,0 +1,13 @@
+name = "Create β"
+filename = "create-beta-fabric-26.4-6.0.10-2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "754871c76761eaffccb3ccb79cd75f5e3cb833c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10281472
+project-id = 1868540

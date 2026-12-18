@@ -1,0 +1,13 @@
+name = "NoucModpack"
+author = "Lueydev"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3c6c671cffb9eacffcad9001b32f3ffb44aca4bf78f4c6f4cf1e1a6ffb1979be"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"
