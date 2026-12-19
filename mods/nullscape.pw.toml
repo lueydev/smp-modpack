@@ -1,0 +1,13 @@
+name = "Nullscape"
+filename = "Nullscape_26.4_v2.0.1-26.4.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "2940c4b18fa4f17a0696e4f112160200f23a2d2d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10371586
+project-id = 570354

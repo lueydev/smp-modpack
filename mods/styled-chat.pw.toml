@@ -1,0 +1,13 @@
+name = "Styled Chat"
+filename = "styled-chat-2.15.0+26.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/doqSKB0e/versions/8skSotdQ/styled-chat-2.15.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "8db7ce79156783250c866988a905814ad68754fe3fdfe64b7fdb24b365437b0ea0e51227c38aa64804ccad5af19bcab1151a6e165101e838d357c02b3c9e0181"
+
+[update]
+[update.modrinth]
+mod-id = "doqSKB0e"
+version = "8skSotdQ"

@@ -1,0 +1,13 @@
+name = "Create Fly: Steam 'n' Rails Continued"
+filename = "SNR.FLY-STABLE-1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d0332af4cb3575908ab58c3a8b65aec9687ff7b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10384023
+project-id = 1608079

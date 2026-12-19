@@ -1,0 +1,13 @@
+name = "Tom's Simple Storage Mod"
+filename = "toms_storage_fabric-26.4-2.13.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XZNI4Cpy/versions/QWUYajX9/toms_storage_fabric-26.4-2.13.0.jar"
+hash-format = "sha512"
+hash = "24be91c54b4e453efb4e7f17d295b6679f131c9cf152981b6507860e5c983d6eca21c3f8681f41c802b44d3d405d91c18bf0a2dd1e62295a312706ed3098ab3c"
+
+[update]
+[update.modrinth]
+mod-id = "XZNI4Cpy"
+version = "QWUYajX9"

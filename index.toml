@@ -11,6 +11,11 @@ hash = "894b1a33afd82d48622186522b8f2e2703e23420ff3bf8a9d1ecee421e651591"
 metafile = true
 
 [[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "314785100bd008beedf77a35de8631a34d34f7668d18635c0ce5bd82d07907ea"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "7cc11b0f37971611be2cde18ca1cda955b49c4a57c37ccdbc99099df57db966f"
 metafile = true
@@ -121,8 +126,23 @@ hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
 metafile = true
 
 [[files]]
+file = "mods/music-player-extended.pw.toml"
+hash = "4213945ae0fa20048baf949a56accfc7cc07691dd216fb7f6e44a6baba89fd82"
+metafile = true
+
+[[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "8f5fb3b2bbe9e36e874fd57a7ce2e2ded5ae76871e6297a841ebd4cab50134c2"
+metafile = true
+
+[[files]]
+file = "mods/no-dim.pw.toml"
+hash = "92a14e7c77793134b8978efddb8832be67dae64aed624f1b406840da1e017408"
+metafile = true
+
+[[files]]
+file = "mods/nullscape.pw.toml"
+hash = "60c1eaced9a4308ad8fae85b6e841a7b53dffe256a31dd97fea59862b404e03b"
 metafile = true
 
 [[files]]
@@ -166,6 +186,16 @@ hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
 metafile = true
 
 [[files]]
+file = "mods/steam-and-rails.pw.toml"
+hash = "db53703f1d4c3df9cf46f7e05c8b6ee1d1e7e667e5cac3673114243df6a2e147"
+metafile = true
+
+[[files]]
+file = "mods/styled-chat.pw.toml"
+hash = "838c732242833587a95de196e7c7a092139cff513e3a3ca08491af6377d4051c"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "8ea4631a251f87f1592be119333bd787ead34a939bd16427e9d0320b4a56d7a5"
 metafile = true
@@ -173,6 +203,11 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "0ce76fafc90ba213a4a142f3dec3136e2ec90565b1c72c9d8fd402a378646eed"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "5afdad36acceb0575ca95afa08aa418027ebca25976b58474b135f7d7feedefe"
 metafile = true
 
 [[files]]
