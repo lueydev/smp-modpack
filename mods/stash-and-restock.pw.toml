@@ -1,0 +1,18 @@
+name = "Stash and Restock"
+filename = "StashRestock-1.0.0(fabric).jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/16dLw9df/versions/W9VeDrt8/StashRestock-1.0.0%28fabric%29.jar"
+hash-format = "sha512"
+hash = "c3946401938739f0e368a6108d7239bf3a1d06198c5500d1ea1639379cb62cd64ce3b20ffc2a022304a0912292d8212bddeabdb213b6f0592afbb6364c01be6a"
+
+[update]
+[update.modrinth]
+mod-id = "16dLw9df"
+version = "W9VeDrt8"
+
+[option]
+optional = true
+default = false
+description = "Guarda itens nos baús próximos e reabastece pilhas do inventário."

@@ -1,0 +1,13 @@
+name = "Even More Instruments!"
+filename = "evenmoreinstruments-fabric-26.4-6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mcs3cqJ1/versions/TIn95Hnl/evenmoreinstruments-fabric-26.4-6.2.jar"
+hash-format = "sha512"
+hash = "25fd55991a873d67e0ada0604aa2a7801e9e43dff36b8f83255166916e1580008f952ca8af6f54e21de4885bacf7f9b976a24084329d47a2637774279bce7eb6"
+
+[update]
+[update.modrinth]
+mod-id = "Mcs3cqJ1"
+version = "TIn95Hnl"

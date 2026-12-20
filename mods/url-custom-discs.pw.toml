@@ -1,0 +1,13 @@
+name = "URL Custom Discs"
+filename = "URLCustomDiscs-fabric-1.1.0+26.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/9dkRl54Z/versions/dUBul16Q/URLCustomDiscs-fabric-1.1.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "d7c27055cdbec93088589e2e181b463eafec2f7b594fb70b76b391487cb065ba75d44af6b8be046bfb87f218ff37cfa9b32c632501b5d5779aebbbbf9c2948c2"
+
+[update]
+[update.modrinth]
+mod-id = "9dkRl54Z"
+version = "dUBul16Q"

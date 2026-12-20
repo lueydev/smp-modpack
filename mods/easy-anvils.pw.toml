@@ -1,0 +1,13 @@
+name = "Easy Anvils"
+filename = "easyanvils-v26.4.0-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OZBR5JT5/versions/UeZIUwnE/easyanvils-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "43c63051fa2f608dcbfce16807fffa385a1b36b089f70e2bc5dfc5c5b7e1d98f3fefa7d28fb663060cf2bede28ce4cb716af6f8e5a4acc38b1b37f30f44ca19e"
+
+[update]
+[update.modrinth]
+mod-id = "OZBR5JT5"
+version = "UeZIUwnE"

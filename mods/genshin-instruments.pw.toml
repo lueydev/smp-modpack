@@ -1,0 +1,13 @@
+name = "Genshin Instruments"
+filename = "genshinstrument-fabric-26.4-5.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UUD6Qkij/versions/CPFR65c0/genshinstrument-fabric-26.4-5.2.1.jar"
+hash-format = "sha512"
+hash = "6d655cf1f97aa5dde2da018db23f3f5a0b65a1a08dfe83b86535228710515f20f9a8ab545d37784b918f2fa290c4d389f58cd90e30a03608a71c615389556c6a"
+
+[update]
+[update.modrinth]
+mod-id = "UUD6Qkij"
+version = "CPFR65c0"

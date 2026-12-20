@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
 metafile = true
@@ -13,6 +18,11 @@ metafile = true
 [[files]]
 file = "mods/chatanimation.pw.toml"
 hash = "314785100bd008beedf77a35de8631a34d34f7668d18635c0ce5bd82d07907ea"
+metafile = true
+
+[[files]]
+file = "mods/clutterbestiary.pw.toml"
+hash = "401cb5d0e1c558e11022d0ae9b7c5b4489149914056a1ec8d4a9d1d99751f2ce"
 metafile = true
 
 [[files]]
@@ -46,6 +56,21 @@ hash = "ff797cacbc4a8ec66199336c11e4e18e7649e6f8e9518a9d1fca7e0636d38d8a"
 metafile = true
 
 [[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "67ef0c5434cbca49e9b7cd6d2f3818b7635ad089ddaf8023225fabc882022c48"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "a0f64c966db6ff36192abff228afac7e731c5b33f0756f4bbff0d5adc699d602"
+metafile = true
+
+[[files]]
+file = "mods/easy-shulker-boxes.pw.toml"
+hash = "6849c1ac2d555cd0cf7406269eb58d2107c28e5f9294d3eca26bdf74b292a344"
+metafile = true
+
+[[files]]
 file = "mods/easyauth.pw.toml"
 hash = "0f8cc5e68b9d610aca0d7ae512a2059c4582df5e567c383588a3c067f2c06cd5"
 metafile = true
@@ -53,6 +78,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/evenmoreinstruments.pw.toml"
+hash = "1095ab45b90a50ab94630ce938bf0e043415c5e7ea462ccdbcc1877ffaff306f"
 metafile = true
 
 [[files]]
@@ -76,8 +106,18 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "1b77980b532af0cb39a382ec796488d03e46d83b80e658c505f574f23d3e3a54"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "6e944e0b17fe8d1ec926474249a35416c713b32a2fe65be6c15e003bdaca91d9"
+metafile = true
+
+[[files]]
+file = "mods/genshin-instruments.pw.toml"
+hash = "01392bba5b354d200aa7596c674c7f168df71327162f6511b8f4697e3e828157"
 metafile = true
 
 [[files]]
@@ -126,6 +166,11 @@ hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "4741cf121069cfa9ee8440b4a479a8c9757f95b55d531513687e645335c91b81"
+metafile = true
+
+[[files]]
 file = "mods/music-player-extended.pw.toml"
 hash = "4213945ae0fa20048baf949a56accfc7cc07691dd216fb7f6e44a6baba89fd82"
 metafile = true
@@ -161,6 +206,11 @@ hash = "9b37b143381a121756205eb8bfb5b4e7ad87045154f878a1e81d91285bee79fe"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "f8c91553713a0f167d9297f61aef5ee7cc7fc8d9b0b3b9fb6ce07a4b8fa0d293"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "239d419676063e3c82facfa9c4274585ced4e8369160804f5c78eb518694eb38"
 metafile = true
@@ -191,6 +241,11 @@ hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
 metafile = true
 
 [[files]]
+file = "mods/stash-and-restock.pw.toml"
+hash = "074bfc2e3eb8145b0eeb5a4c495762eb74d7868e5a1462099115aae075296a10"
+metafile = true
+
+[[files]]
 file = "mods/steam-and-rails.pw.toml"
 hash = "db53703f1d4c3df9cf46f7e05c8b6ee1d1e7e667e5cac3673114243df6a2e147"
 metafile = true
@@ -218,6 +273,11 @@ metafile = true
 [[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "78ba137f63d2d1df30f9f0bad18eeed38af5990abc7dfcc9f24c13ad75493911"
+metafile = true
+
+[[files]]
+file = "mods/url-custom-discs.pw.toml"
+hash = "5d2a4f848d0cdf5986e3ef4551b00db299689a9cf52f4b2908805a528d4354b9"
 metafile = true
 
 [[files]]
