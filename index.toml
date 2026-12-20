@@ -46,6 +46,11 @@ hash = "22916b0e7989b5ba7410a6cbc32c16544b57ef35c582bb7350c8259b7099183c"
 metafile = true
 
 [[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "1a25bc399bd02242460f744899deb7096e82641397e6262003dfb370907b87cc"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "a850f209c49756fb79889400993f101970313b2a4c5725ef2c6af01d82063075"
 metafile = true
@@ -268,6 +273,16 @@ metafile = true
 [[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "5afdad36acceb0575ca95afa08aa418027ebca25976b58474b135f7d7feedefe"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "4739e5514baefeb2906b0b6cea8b80c8d0ec6f81b3e4e1a1597285c0a5534cae"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "dd8925a07ed6fb993000e9023f25d2a5fbf3bdd64d037b3e5f3a45ef9c51068c"
 metafile = true
 
 [[files]]
