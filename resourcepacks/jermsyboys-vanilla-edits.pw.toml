@@ -1,0 +1,13 @@
+name = "JermsyBoy's Vanilla Edits"
+filename = "JermsyBoy's Vanilla Edits V1.3.11-1.21.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "55ffce0b9d5b58681f9fac58fdbdffd5857ce279"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5622904
+project-id = 351504

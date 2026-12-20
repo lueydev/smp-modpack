@@ -289,3 +289,8 @@ metafile = true
 file = "mods/waystones.pw.toml"
 hash = "f6fc8da5bc8cf36eeac51452267d8206d4e769011e67196cd050c7336b28e8d3"
 metafile = true
+
+[[files]]
+file = "resourcepacks/jermsyboys-vanilla-edits.pw.toml"
+hash = "30df2be339207c371af46a4b421a040828e38e29785dadeb74e1254fa7d412a4"
+metafile = true
