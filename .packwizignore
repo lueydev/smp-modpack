@@ -1,3 +1,4 @@
 /server-config/
 /update-server.ps1
 /update-server*.ps1
+/pack-assets/
