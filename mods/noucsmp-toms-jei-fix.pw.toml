@@ -1,0 +1,8 @@
+name = "NoucSMP - Tom's JEI Fix"
+filename = "noucsmp-toms-jei-fix-1.0.0-fabric-26.4.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/9d8728539b2b5429b427e93225b60a20047600d6955d45997b8b40bd1bde875e/pack-assets/noucsmp-toms-jei-fix-1.0.0-fabric-26.4.jar"
+hash-format = "sha256"
+hash = "29671f98f2164b0b71d51311216997fef35911a8cfd8745e2d7c18b23f4fcb02"

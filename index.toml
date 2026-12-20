@@ -141,6 +141,11 @@ hash = "92a14e7c77793134b8978efddb8832be67dae64aed624f1b406840da1e017408"
 metafile = true
 
 [[files]]
+file = "mods/noucsmp-toms-jei-fix.pw.toml"
+hash = "8356175eed6bf9d1b4093d19842bc178c0dcd241a7c93fcd635ebeb6b84eddc2"
+metafile = true
+
+[[files]]
 file = "mods/nullscape.pw.toml"
 hash = "60c1eaced9a4308ad8fae85b6e841a7b53dffe256a31dd97fea59862b404e03b"
 metafile = true
