@@ -51,6 +51,11 @@ hash = "1a25bc399bd02242460f744899deb7096e82641397e6262003dfb370907b87cc"
 metafile = true
 
 [[files]]
+file = "mods/debugify.pw.toml"
+hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "a850f209c49756fb79889400993f101970313b2a4c5725ef2c6af01d82063075"
 metafile = true
@@ -136,6 +141,11 @@ hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
 metafile = true
 
 [[files]]
+file = "mods/ixeris.pw.toml"
+hash = "3fc80a107b696d4fdf4d9a98ac9ccb80484e6c893031d98fda80884925217ab1"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
 metafile = true
@@ -166,8 +176,18 @@ hash = "3657b03395479edb1d3a19f00c32adff3f8623a207d803d90f8a54b30266112b"
 metafile = true
 
 [[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "a04221ee702f8b0f1eb75d5d45309bfc8fd53de8f6575ba26baa473dcb376b52"
 metafile = true
 
 [[files]]
@@ -292,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/url-custom-discs.pw.toml"
-hash = "5d2a4f848d0cdf5986e3ef4551b00db299689a9cf52f4b2908805a528d4354b9"
+hash = "caf65e82c2eaec895a1ed3b7606e10b4a8496a0e433a88dbea2e3e8a9ad233af"
 metafile = true
 
 [[files]]

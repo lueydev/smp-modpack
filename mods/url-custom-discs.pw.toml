@@ -1,6 +1,6 @@
 name = "URL Custom Discs"
 filename = "URLCustomDiscs-fabric-1.1.0+26.4.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/9dkRl54Z/versions/dUBul16Q/URLCustomDiscs-fabric-1.1.0%2B26.4.jar"
