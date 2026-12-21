@@ -41,6 +41,11 @@ hash = "c198ff7e0171aa17f0588e5284df579c472e898b41f29e98828c2fa4548afb6f"
 metafile = true
 
 [[files]]
+file = "mods/create-connected-nouc.pw.toml"
+hash = "9bad041d415a0cc66143fbd41bbdfe50bc9b553cf9f0492b4e2ed01065468fd6"
+metafile = true
+
+[[files]]
 file = "mods/creeper-griefing-off.pw.toml"
 hash = "22916b0e7989b5ba7410a6cbc32c16544b57ef35c582bb7350c8259b7099183c"
 metafile = true
