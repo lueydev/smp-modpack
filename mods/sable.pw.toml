@@ -1,8 +1,0 @@
-name = "Sable - NoucSMP Fabric 26.4"
-filename = "sable-fabric-26.4-2.0.6-port.1+mc26.4.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/lueydev/smp-modpack/845892fe0cf609d3a144bf3e267fc9369fe9214314e33afc3c92241016e07f5d/pack-assets/sable-fabric-26.4-2.0.6-port.1%2Bmc26.4.jar"
-hash-format = "sha256"
-hash = "cbaf751e83e10e03b1832ef9b94df6269327d95bd6331d185d382cfa1caeafab"
