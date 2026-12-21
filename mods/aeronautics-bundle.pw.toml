@@ -1,0 +1,8 @@
+name = "Create Aeronautics (Simulated, Aeronautics, Offroad) - NoucSMP Fabric 26.4"
+filename = "aeronautics-bundle-fabric-26.4-1.3.2-port.1+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/845892fe0cf609d3a144bf3e267fc9369fe9214314e33afc3c92241016e07f5d/pack-assets/aeronautics-bundle-fabric-26.4-1.3.2-port.1%2Bmc26.4.jar"
+hash-format = "sha256"
+hash = "70ca420cd03f128d42ad7c0a7aff739761a5a020c1c05ece81299099e002533f"
