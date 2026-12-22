@@ -1,0 +1,8 @@
+name = "NoucSMP - Veil HUD"
+filename = "nouc-veil-hud-1.0.0+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/3612f5c55077ec24dfbee64f5ce2f65db7ae0680636527d6daf49d191432e828/pack-assets/nouc-veil-hud-1.0.0%2Bmc26.4.jar"
+hash-format = "sha256"
+hash = "a5a86c7918267bad3f8f3e0dbcf4e65b846762e1c98b027280f83b681864d405"
