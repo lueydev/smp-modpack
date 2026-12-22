@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/aeronautics-bundle.pw.toml"
-hash = "37c6bb82294c0ca172c9b89577fa9aa1ad53cab03f03637084cf8757c5323782"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
 metafile = true
