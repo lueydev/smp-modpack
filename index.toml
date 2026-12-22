@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/aeronautics-bundle.pw.toml"
+hash = "37c6bb82294c0ca172c9b89577fa9aa1ad53cab03f03637084cf8757c5323782"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
 metafile = true
@@ -248,6 +253,11 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "aa7fc13332bf86c18438618b6957254408a101a7e4a6e3306e3caf293e3f8f12"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "fdc2abef8d7611809ff89880f6d696874a8294bfb3b4ee5c01418c8e67109413"
 metafile = true
 
 [[files]]
