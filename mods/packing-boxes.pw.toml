@@ -1,0 +1,8 @@
+name = "Packing Boxes"
+filename = "packing_boxes-1.2.2-26.4.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/c3e4fadada2e2bf014986d7189d5d6ffedc3b3b81a94ecdfa93c0636e8026449/pack-assets/packing_boxes-1.2.2-26.4.jar"
+hash-format = "sha256"
+hash = "7f62d232cf1ec81b5c8d4dba46afe6195afcd378aa95724453205958ac3342b5"

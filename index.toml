@@ -16,6 +16,11 @@ hash = "894b1a33afd82d48622186522b8f2e2703e23420ff3bf8a9d1ecee421e651591"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "e4a577e3cf7035567316dd22f2e67a146942dc262e436ab7a937a5558135774b"
+metafile = true
+
+[[files]]
 file = "mods/chatanimation.pw.toml"
 hash = "314785100bd008beedf77a35de8631a34d34f7668d18635c0ce5bd82d07907ea"
 metafile = true
@@ -223,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/nullscape.pw.toml"
 hash = "60c1eaced9a4308ad8fae85b6e841a7b53dffe256a31dd97fea59862b404e03b"
+metafile = true
+
+[[files]]
+file = "mods/packing-boxes.pw.toml"
+hash = "a332d55f830c73376dd12ccf1d5a71c2b8fd0b461d397e934d73784b01ed7b8b"
 metafile = true
 
 [[files]]
