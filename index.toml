@@ -216,11 +216,6 @@ hash = "92a14e7c77793134b8978efddb8832be67dae64aed624f1b406840da1e017408"
 metafile = true
 
 [[files]]
-file = "mods/nouc-veil-hud.pw.toml"
-hash = "21ac224a1163786479dc84d04acad956ffcd0897ea1e777d8ecd9cf5e42e2da6"
-metafile = true
-
-[[files]]
 file = "mods/noucsmp-toms-jei-fix.pw.toml"
 hash = "8356175eed6bf9d1b4093d19842bc178c0dcd241a7c93fcd635ebeb6b84eddc2"
 metafile = true
@@ -253,11 +248,6 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "aa7fc13332bf86c18438618b6957254408a101a7e4a6e3306e3caf293e3f8f12"
-metafile = true
-
-[[files]]
-file = "mods/sable.pw.toml"
-hash = "fdc2abef8d7611809ff89880f6d696874a8294bfb3b4ee5c01418c8e67109413"
 metafile = true
 
 [[files]]
