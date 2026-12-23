@@ -1,0 +1,59 @@
+NoucSMP | 50 emotes
+
+19 da comunidade (CC0) e 31 criados para o NoucSMP.
+Origem dos emotes da comunidade: https://github.com/KosmX/Emotecraft-emotes/tree/master/emotes
+
+O Packwiz faz a instalação automaticamente. Para instalar à mão, extraia a pasta emotes ao lado de mods.
+
+Abra a roda de emotes com B. Se houver conflito, troque a tecla do Emotecraft em Controles.
+
+01. Comunidade | Twerk | Nanalolita | Twerk.json
+02. Comunidade | Bow 1 | Helper### | bow1.json
+03. Comunidade | Bow 2 | Helper### | bow2.json
+04. Comunidade | club penguin dance | Wah0o | club_penguin_dance.json
+05. Comunidade | cool sit | Wah0o | cool_sit.json
+06. Comunidade | Dab | Kale Ko | dab.json
+07. Comunidade | The floss | Good Deeds Josh | floss.json
+08. Comunidade | Floss Dance | iFeelHealU | floss_dance3.json
+09. Comunidade | Headspin | ME | headspin.json
+10. Comunidade | Hand on heart | Milka | heart.json
+11. Comunidade | <3 | iMaterix | hearthands.json
+12. Comunidade | Hug | KosmX | hug.json
+13. Comunidade | Jump | Kale Ko | jump.json
+14. Comunidade | Jumping Jacks | Good Deeds Josh | jumping jacks.json
+15. Comunidade | gestures | iMaterix | make_gestures.json
+16. Comunidade | hello | iFeelHealU | meeting.json
+17. Comunidade | Orange Justice | Good Deeds Josh | orange justice.json
+18. Comunidade | Selfie | Kale Ko | selfie.json
+19. Comunidade | Take the L | Good Deeds Josh | take the l.json
+20. Pista | Passinho do cria | NoucSMP | nouc-pista-passinho-do-cria.json
+21. Pista | Samba no bloco | NoucSMP | nouc-pista-samba-no-bloco.json
+22. Pista | Robô sem bateria | NoucSMP | nouc-pista-robo-sem-bateria.json
+23. Pista | Sarrada no ar | NoucSMP | nouc-pista-sarrada-no-ar.json
+24. Pista | Desce até o chão | NoucSMP | nouc-pista-desce-ate-o-chao.json
+25. Pista | Dancinha do PIX | NoucSMP | nouc-pista-dancinha-do-pix.json
+26. Pista | Disco anos 70 | NoucSMP | nouc-pista-disco-anos-70.json
+27. Palco | DJ da pracinha | NoucSMP | nouc-palco-dj-da-pracinha.json
+28. Palco | Solo de guitarra | NoucSMP | nouc-palco-solo-de-guitarra.json
+29. Palco | Bateria imaginária | NoucSMP | nouc-palco-bateria-imaginaria.json
+30. Palco | Vocalista do bar | NoucSMP | nouc-palco-vocalista-do-bar.json
+31. Palco | Palmas no alto | NoucSMP | nouc-palco-palmas-no-alto.json
+32. Palco | Bate cabeça | NoucSMP | nouc-palco-bate-cabeca.json
+33. Reação | Morri de rir | NoucSMP | nouc-reacao-morri-de-rir.json
+34. Reação | Vergonha alheia | NoucSMP | nouc-reacao-vergonha-alheia.json
+35. Reação | A culpa é dele | NoucSMP | nouc-reacao-a-culpa-e-dele.json
+36. Reação | Mandar beijo | NoucSMP | nouc-reacao-mandar-beijo.json
+37. Reação | Mic drop | NoucSMP | nouc-reacao-mic-drop.json
+38. Meme | Lag de 999 ms | NoucSMP | nouc-meme-lag-de-999-ms.json
+39. Meme | Pombo assustado | NoucSMP | nouc-meme-pombo-assustado.json
+40. Meme | Drama de novela | NoucSMP | nouc-meme-drama-de-novela.json
+41. Meme | Rasteira invisível | NoucSMP | nouc-meme-rasteira-invisivel.json
+42. Meme | Pisei no Lego | NoucSMP | nouc-meme-pisei-no-lego.json
+43. Mine | Creeper atrás de mim | NoucSMP | nouc-mine-creeper-atras-de-mim.json
+44. Mine | Caiu na lava | NoucSMP | nouc-mine-caiu-na-lava.json
+45. Mine | Aldeão cobrando caro | NoucSMP | nouc-mine-aldeao-cobrando-caro.json
+46. Mine | Comi baiacu | NoucSMP | nouc-mine-comi-baiacu.json
+47. Create | Britadeira | NoucSMP | nouc-create-britadeira.json
+48. Create | Carrinho sem freio | NoucSMP | nouc-create-carrinho-sem-freio.json
+49. Arena | Mortal pra trás | NoucSMP | nouc-arena-mortal-pra-tras.json
+50. Arena | Defesa de pênalti | NoucSMP | nouc-arena-defesa-de-penalti.json
