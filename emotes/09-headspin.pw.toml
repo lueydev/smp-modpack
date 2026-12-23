@@ -1,0 +1,8 @@
+name = "Nouc | Headspin"
+filename = "headspin.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/headspin.json"
+hash-format = "sha256"
+hash = "dc3b8be9ff5eb29ba9cb4967da12efcd8630434902ea8e6e087c7a5951b943d5"

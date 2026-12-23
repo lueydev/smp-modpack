@@ -1,0 +1,8 @@
+name = "Nouc | Palco - Solo de guitarra"
+filename = "nouc-palco-solo-de-guitarra.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-palco-solo-de-guitarra.json"
+hash-format = "sha256"
+hash = "77c4e7da11b73702e13152c1617cd1dea02e6fd7e1e35c443762ec9607a669fe"

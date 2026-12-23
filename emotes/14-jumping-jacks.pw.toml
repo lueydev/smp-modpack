@@ -1,0 +1,8 @@
+name = "Nouc | Jumping Jacks"
+filename = "jumping jacks.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/jumping%20jacks.json"
+hash-format = "sha256"
+hash = "65714e9dc6f46da3045aa346abb4022cd81f6014c04e3a7b586f188178faa6ee"

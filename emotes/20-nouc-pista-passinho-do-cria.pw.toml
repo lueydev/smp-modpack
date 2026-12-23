@@ -1,0 +1,8 @@
+name = "Nouc | Pista - Passinho do cria"
+filename = "nouc-pista-passinho-do-cria.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-pista-passinho-do-cria.json"
+hash-format = "sha256"
+hash = "26b6eab6aeb49a4c9337e06432f65f4b55ff4f427d1d4d26fabdf79181de14f0"

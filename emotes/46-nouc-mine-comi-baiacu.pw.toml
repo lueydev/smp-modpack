@@ -1,0 +1,8 @@
+name = "Nouc | Mine - Comi baiacu"
+filename = "nouc-mine-comi-baiacu.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-mine-comi-baiacu.json"
+hash-format = "sha256"
+hash = "b08ecc5012e43615e004cb3b67b3d37673a7cd4f0efe46459c1d6ae773701e0d"

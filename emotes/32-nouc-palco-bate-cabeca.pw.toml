@@ -1,0 +1,8 @@
+name = "Nouc | Palco - Bate cabeça"
+filename = "nouc-palco-bate-cabeca.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-palco-bate-cabeca.json"
+hash-format = "sha256"
+hash = "c53e185e1c7e75539b2b733aa463c26a8e3b085365ed2108eecfffb30b0a10cb"

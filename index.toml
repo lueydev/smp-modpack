@@ -1,6 +1,256 @@
 hash-format = "sha256"
 
 [[files]]
+file = "emotes/01-twerk.pw.toml"
+hash = "d06d7d337392c64f345ecf328c139e86904ec1587e46325822dfd05dc36e1a95"
+metafile = true
+
+[[files]]
+file = "emotes/02-bow1.pw.toml"
+hash = "98cc966b2f40727eb15c74611daf6255866c927b00d8caf2c4c56197ca07c8b5"
+metafile = true
+
+[[files]]
+file = "emotes/03-bow2.pw.toml"
+hash = "118722c13326418768134d0d487d2e3cfc66ccf67fae644a25105ca7b06a604f"
+metafile = true
+
+[[files]]
+file = "emotes/04-club_penguin_dance.pw.toml"
+hash = "c585bd024c367bec1779bc6d261bc43da25956908da118e5dccc0dc95f5b9612"
+metafile = true
+
+[[files]]
+file = "emotes/05-cool_sit.pw.toml"
+hash = "cf5e3844c6c4586be5a53717fd331f816dfeb2125f2493ac56138bfce5d5df2a"
+metafile = true
+
+[[files]]
+file = "emotes/06-dab.pw.toml"
+hash = "df777030792fb50ab42d4ac587da9cee51813a24f8a7aacf23da31a730009d07"
+metafile = true
+
+[[files]]
+file = "emotes/07-floss.pw.toml"
+hash = "7b4a03e0370e1dc4222424b4967c4527e365d55f51877523218a115064775b2c"
+metafile = true
+
+[[files]]
+file = "emotes/08-floss_dance3.pw.toml"
+hash = "2905545335053895a12ec10f19d2a268ee2f78e644e8a410a8bdf56afd81014c"
+metafile = true
+
+[[files]]
+file = "emotes/09-headspin.pw.toml"
+hash = "3d2babb6fa67ab30ffd27676d1d45dbb5f45e41dcb38da041cdf67c3a3d16cfd"
+metafile = true
+
+[[files]]
+file = "emotes/10-heart.pw.toml"
+hash = "0304669993e9cd3d94a6b213168a1da2efad97c9ea8f48e39015d57d66914c91"
+metafile = true
+
+[[files]]
+file = "emotes/11-hearthands.pw.toml"
+hash = "a857656438de94d7e97470622f1478f5a7fbe4dad6411d0bab6f1758172e3d68"
+metafile = true
+
+[[files]]
+file = "emotes/12-hug.pw.toml"
+hash = "6082f5660508783750274b9ca51025d0506859a077e03f259c69e1ea9058fd64"
+metafile = true
+
+[[files]]
+file = "emotes/13-jump.pw.toml"
+hash = "c7fd4b4dbec9b38918f519f7c7b2007a6d639871a78f421400b27f0fc671a52d"
+metafile = true
+
+[[files]]
+file = "emotes/14-jumping-jacks.pw.toml"
+hash = "389001078d009346dcf211b6c6aca384d81f7de91df3178dcafcf0634e7dc55c"
+metafile = true
+
+[[files]]
+file = "emotes/15-make_gestures.pw.toml"
+hash = "eb26702b9607dbaa04f7394f29c6d03ee997e95ee395839af2dd5ccdbcae9426"
+metafile = true
+
+[[files]]
+file = "emotes/16-meeting.pw.toml"
+hash = "16f2440d0ee7c1ca60fbb05e77c5642e47b8fc7231639c84e693436ab46c7b67"
+metafile = true
+
+[[files]]
+file = "emotes/17-orange-justice.pw.toml"
+hash = "548f57c8a2b1a7a01afb61e71f7daeba3d6668c3e1dd5694346be78e9f2bc68b"
+metafile = true
+
+[[files]]
+file = "emotes/18-selfie.pw.toml"
+hash = "f1fd738d430b0c440a09cd3e2c80d71fbe5a79575a0e74cfc6282cc57345667c"
+metafile = true
+
+[[files]]
+file = "emotes/19-take-the-l.pw.toml"
+hash = "c98bdbb491e0ed84a4542c47b496c92bf13895ba69da63c902e6412b755e5fe9"
+metafile = true
+
+[[files]]
+file = "emotes/20-nouc-pista-passinho-do-cria.pw.toml"
+hash = "25f1f1b71f775cb0953db4faae683cdefd1b53c297229e480e63a69b3f28ca4e"
+metafile = true
+
+[[files]]
+file = "emotes/21-nouc-pista-samba-no-bloco.pw.toml"
+hash = "916e27773d3f2bc5e748e5e26c9c466bee009a62b5182b0d015439b2254a4ae7"
+metafile = true
+
+[[files]]
+file = "emotes/22-nouc-pista-robo-sem-bateria.pw.toml"
+hash = "2c2869a53a556daa8b12418b1430eb07779bf5c721991f158de06ebca975cb7b"
+metafile = true
+
+[[files]]
+file = "emotes/23-nouc-pista-sarrada-no-ar.pw.toml"
+hash = "efed3dfbd7048ada0490622fa496e65bfc33871ea1ffe99cbe0701022721994c"
+metafile = true
+
+[[files]]
+file = "emotes/24-nouc-pista-desce-ate-o-chao.pw.toml"
+hash = "a1e457ac6a6deba405e39b19f2f3cbe315b8a5add790c634e86572bb08867113"
+metafile = true
+
+[[files]]
+file = "emotes/25-nouc-pista-dancinha-do-pix.pw.toml"
+hash = "59670fe97c0c4034f4a9a48b1381525a944f0dffa65c2e91f7a387a45b6960c7"
+metafile = true
+
+[[files]]
+file = "emotes/26-nouc-pista-disco-anos-70.pw.toml"
+hash = "4fdc0679831efe41628cdafbd69fcf3792ea9363de983b919eef8c52a99a2b48"
+metafile = true
+
+[[files]]
+file = "emotes/27-nouc-palco-dj-da-pracinha.pw.toml"
+hash = "574a2d1a4486007b96b84c096538ff609d39282e87bb6a1800f52f73c07d747a"
+metafile = true
+
+[[files]]
+file = "emotes/28-nouc-palco-solo-de-guitarra.pw.toml"
+hash = "4bd682dbf0b5a069630b139503fb075a26fd8b3fe4dd07022cc905c92dabd85c"
+metafile = true
+
+[[files]]
+file = "emotes/29-nouc-palco-bateria-imaginaria.pw.toml"
+hash = "6d8a92f061e38b3d5c3d56cf05a8467cc25c4cd4a79edf54718c1a5c9916ec33"
+metafile = true
+
+[[files]]
+file = "emotes/30-nouc-palco-vocalista-do-bar.pw.toml"
+hash = "a71dd9671fad415b1d1471ce85c06a42968c1073480d75fc76ead5a0dbbe1d67"
+metafile = true
+
+[[files]]
+file = "emotes/31-nouc-palco-palmas-no-alto.pw.toml"
+hash = "115627f759e1d1509320b854026aa407c393f981ca916c4e50c5b495030dab6b"
+metafile = true
+
+[[files]]
+file = "emotes/32-nouc-palco-bate-cabeca.pw.toml"
+hash = "39274fd488b829e03bfb476a29b568943b72d519d83247f8658dc6647641c051"
+metafile = true
+
+[[files]]
+file = "emotes/33-nouc-reacao-morri-de-rir.pw.toml"
+hash = "f432d7fcd745ac27b622d13d43214ae11f32155fe11a84b6de194e62ade32d82"
+metafile = true
+
+[[files]]
+file = "emotes/34-nouc-reacao-vergonha-alheia.pw.toml"
+hash = "20472d9fe41ac0e417dc144e77249e3c1ea84839af24ebd375062d880ebf2653"
+metafile = true
+
+[[files]]
+file = "emotes/35-nouc-reacao-a-culpa-e-dele.pw.toml"
+hash = "4791f9de9dd5f0ede78dcec6b4e4efb1fc07d7ac088ba4ef35d9b661444eb9c6"
+metafile = true
+
+[[files]]
+file = "emotes/36-nouc-reacao-mandar-beijo.pw.toml"
+hash = "284bbd141aad658c42b77c13eef7c0248158932028261d90cb15aa3b77c702af"
+metafile = true
+
+[[files]]
+file = "emotes/37-nouc-reacao-mic-drop.pw.toml"
+hash = "88aaf5b560178b07ee00d3881acad75f09d6e25337fcfa3b753241edf3e6eb18"
+metafile = true
+
+[[files]]
+file = "emotes/38-nouc-meme-lag-de-999-ms.pw.toml"
+hash = "c7cf7fc95625636faba508a90eda3e4a948f0d565d7cc0a241afcd67d0f78037"
+metafile = true
+
+[[files]]
+file = "emotes/39-nouc-meme-pombo-assustado.pw.toml"
+hash = "580d7981d7287b9474dd11a22bdbe6e63da78697e6c89266bb8d3567c3952193"
+metafile = true
+
+[[files]]
+file = "emotes/40-nouc-meme-drama-de-novela.pw.toml"
+hash = "4d750b9d7ccb086a37961433e62e97c23d162d84b704b9571751e8e6ea496b5f"
+metafile = true
+
+[[files]]
+file = "emotes/41-nouc-meme-rasteira-invisivel.pw.toml"
+hash = "ac8b1f862fc9cc7b7242ef7c6bf53146f0a3ea5f700ccb994bc58f778c0ba13b"
+metafile = true
+
+[[files]]
+file = "emotes/42-nouc-meme-pisei-no-lego.pw.toml"
+hash = "ca56bfe17eba3e3d8d1c1d0bd70a814c4bd7910ee6f9f9e5c3349bc089716738"
+metafile = true
+
+[[files]]
+file = "emotes/43-nouc-mine-creeper-atras-de-mim.pw.toml"
+hash = "75c78a2db4c689d35579088a6a52d28ba7e1cc2e335f6a0c1d7299265e9ee3cb"
+metafile = true
+
+[[files]]
+file = "emotes/44-nouc-mine-caiu-na-lava.pw.toml"
+hash = "374cea3678d701261fde6d89bdaddc35680a7a18016653dd820c3b12b2f6b403"
+metafile = true
+
+[[files]]
+file = "emotes/45-nouc-mine-aldeao-cobrando-caro.pw.toml"
+hash = "fd5dd4e5a64456430f72a7c3de1eb30adae9e2ab7bc800b3b6c6b603e8521fa2"
+metafile = true
+
+[[files]]
+file = "emotes/46-nouc-mine-comi-baiacu.pw.toml"
+hash = "a1d44ff8f040b12a83fab30c4abc3c015fbf7ee1e20b1dc00eed65c96781ec27"
+metafile = true
+
+[[files]]
+file = "emotes/47-nouc-create-britadeira.pw.toml"
+hash = "d7082ad034c5cb4efa71704c8a500c5d85449871dfea161bec2ae9e3884cfa3a"
+metafile = true
+
+[[files]]
+file = "emotes/48-nouc-create-carrinho-sem-freio.pw.toml"
+hash = "9193de5dff1e4de62a2aa2538ec236cd84531ea8d16a79e0f1169de946e726d3"
+metafile = true
+
+[[files]]
+file = "emotes/49-nouc-arena-mortal-pra-tras.pw.toml"
+hash = "7d738a389c526c2f2d936404c63fdb8940aa2a7d688b0c643d99c7338ebd8caa"
+metafile = true
+
+[[files]]
+file = "emotes/50-nouc-arena-defesa-de-penalti.pw.toml"
+hash = "8d120fc5e65f4ea806719cb31a28c8cb254196ef9aea7c0c205447b0e612dedd"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
 metafile = true

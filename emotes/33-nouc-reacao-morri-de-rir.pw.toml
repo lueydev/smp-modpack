@@ -1,0 +1,8 @@
+name = "Nouc | Reação - Morri de rir"
+filename = "nouc-reacao-morri-de-rir.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-reacao-morri-de-rir.json"
+hash-format = "sha256"
+hash = "381488ee2e78c41522d05bebeecd400b52d81b8a8b9e3c85808e60807e6a6f6a"

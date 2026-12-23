@@ -1,0 +1,8 @@
+name = "Nouc | Pista - Samba no bloco"
+filename = "nouc-pista-samba-no-bloco.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-pista-samba-no-bloco.json"
+hash-format = "sha256"
+hash = "b6c7e4e2b97f0cf6abc508e278af2fd05886ee555daa6f19827b5dffe545946b"

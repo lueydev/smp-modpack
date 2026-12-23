@@ -1,0 +1,8 @@
+name = "Nouc | club penguin dance"
+filename = "club_penguin_dance.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/club_penguin_dance.json"
+hash-format = "sha256"
+hash = "91aeba791641240d734179fb8ed3365fa113aaf472144dc5c4f392ee048ebc26"

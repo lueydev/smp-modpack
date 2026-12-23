@@ -1,0 +1,8 @@
+name = "Nouc | Arena - Defesa de pênalti"
+filename = "nouc-arena-defesa-de-penalti.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-arena-defesa-de-penalti.json"
+hash-format = "sha256"
+hash = "114be29a9cbd24b16eaa64e830beb08e308060a53b1aa95d0f8be41deb1f8eea"

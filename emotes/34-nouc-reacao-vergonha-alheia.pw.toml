@@ -1,0 +1,8 @@
+name = "Nouc | Reação - Vergonha alheia"
+filename = "nouc-reacao-vergonha-alheia.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-reacao-vergonha-alheia.json"
+hash-format = "sha256"
+hash = "f0eae3bbd981b61fd905c1522c9d59b65b445eebb34a02c34e84fa3f72cf90ab"

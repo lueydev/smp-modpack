@@ -1,0 +1,8 @@
+name = "Nouc | Meme - Drama de novela"
+filename = "nouc-meme-drama-de-novela.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-meme-drama-de-novela.json"
+hash-format = "sha256"
+hash = "4cc58ee3085acfb462579a5b5191665667ea77e0b20809686c7808f567c4675e"

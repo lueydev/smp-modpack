@@ -1,0 +1,8 @@
+name = "Nouc | Meme - Pisei no Lego"
+filename = "nouc-meme-pisei-no-lego.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-meme-pisei-no-lego.json"
+hash-format = "sha256"
+hash = "3a3fafcd03de874e2dab3cdba8f40abcea97b88cb312a4c527377577b35c67ad"

@@ -1,0 +1,8 @@
+name = "Nouc | Arena - Mortal pra trás"
+filename = "nouc-arena-mortal-pra-tras.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-arena-mortal-pra-tras.json"
+hash-format = "sha256"
+hash = "0754bf3209f72fea7989858ee182a3b6cd046aeb291ba31132c565e2d89e2f57"

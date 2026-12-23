@@ -1,0 +1,8 @@
+name = "Nouc | Reação - A culpa é dele"
+filename = "nouc-reacao-a-culpa-e-dele.json"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/6f3b5e0c83aadafb30d39a9b1db2381421f5fb4af29d3478bf415ff7c924b163/pack-assets/nouc-emotes-50/nouc-reacao-a-culpa-e-dele.json"
+hash-format = "sha256"
+hash = "c21f0f0300b80fede1ae1217bd5cf7e942cc5861a0c6a08159c62f2a18e360dd"
