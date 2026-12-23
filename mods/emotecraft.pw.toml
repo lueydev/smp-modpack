@@ -1,0 +1,13 @@
+name = "Emotecraft"
+filename = "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pZ2wrerK/versions/T9OIqPwN/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar"
+hash-format = "sha512"
+hash = "25fd55bbcb73dc7330cc782ce8e9a50e331b0a81162e0fa61581cf1852d1cb9e2c6d446528a78954de9bbe0006393b035b06355a0574097e1d2f938a7b93ecc8"
+
+[update]
+[update.modrinth]
+mod-id = "pZ2wrerK"
+version = "T9OIqPwN"

@@ -96,6 +96,11 @@ hash = "0f8cc5e68b9d610aca0d7ae512a2059c4582df5e567c383588a3c067f2c06cd5"
 metafile = true
 
 [[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "bec1701df5ce788b8deccb045d90f26e5524bfd45df481a6295234a2a38c35d8"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
@@ -238,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "9ce5ae3c326ff9f13b09cf0d2903dad7af302be2be3764594037a0b1a512b1ec"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "6ea1b74a192091360f2876fa3cb516968fc9ed3e966c0c30e93aa3f59c6e09de"
 metafile = true
 
 [[files]]
