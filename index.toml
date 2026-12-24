@@ -536,11 +536,6 @@ hash = "65889a21a4bfb79c4c0a98f442477b9f27f8b8069adc751d3c2e1edddc0ff813"
 metafile = true
 
 [[files]]
-file = "mods/simple-voice-chat.pw.toml"
-hash = "bb801bb2576d4150d6673e074d37701690f96c4742594295422e0e0f377dc476"
-metafile = true
-
-[[files]]
 file = "mods/skinrestorer.pw.toml"
 hash = "106c089fcf188eec71f174f528efcd1c4b1b44f91dbe7a6c3b38459087611a6d"
 metafile = true
