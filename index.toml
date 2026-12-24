@@ -436,6 +436,16 @@ hash = "8e1e35bd3425c994ae802aa3f59df51df0c782d8e271f9ef79675595ef82e45e"
 metafile = true
 
 [[files]]
+file = "mods/mc-stargate.pw.toml"
+hash = "2b50966326af2402de58661ab1192e267ca1f42ed10bee10dc0629f59048b771"
+metafile = true
+
+[[files]]
+file = "mods/mc-worlds.pw.toml"
+hash = "9d0c87702394ca6b7af55bef3dce758c1a607081ede60f10668aaf5cdd9d9c70"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "3657b03395479edb1d3a19f00c32adff3f8623a207d803d90f8a54b30266112b"
 metafile = true

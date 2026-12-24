@@ -1,0 +1,13 @@
+name = "Worlds: Multiverse for Fabric"
+filename = "worlds-2.3.8+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rDdf0tz6/versions/Xtvt1cUI/worlds-2.3.8%2B26.4.jar"
+hash-format = "sha512"
+hash = "2e22a248332f20c613f1f8381c385b060f2eacba859e5ff49b29d90ded9570b18474718f95ad4cded9233be6a58bb7d5af5cfcc3506e2508143a8cdc13802ecf"
+
+[update]
+[update.modrinth]
+mod-id = "rDdf0tz6"
+version = "Xtvt1cUI"

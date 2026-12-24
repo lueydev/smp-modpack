@@ -1,0 +1,13 @@
+name = "Stargate: Wellspring, a The Sift Dimension"
+filename = "stargate-1.12.6+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a4uUVkNz/versions/YjooYxGA/stargate-1.12.6%2B26.4.jar"
+hash-format = "sha512"
+hash = "21728652e913188d5ec00a1eccc732e3c5a633d0ad3f0096b31c99af976338ad342e60e30696a8d3207f77ed9ed353c8735e31ea4a6f1609262f240d1d1a897b"
+
+[update]
+[update.modrinth]
+mod-id = "a4uUVkNz"
+version = "YjooYxGA"
