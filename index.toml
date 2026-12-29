@@ -541,6 +541,11 @@ hash = "106c089fcf188eec71f174f528efcd1c4b1b44f91dbe7a6c3b38459087611a6d"
 metafile = true
 
 [[files]]
+file = "mods/sliceanddice.pw.toml"
+hash = "0f3c6e167215aaf78092eedc4eb68212e2485350bbdef020835a3b6600f8367c"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
 metafile = true

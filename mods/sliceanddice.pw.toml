@@ -1,0 +1,8 @@
+name = "Create Slice & Dice"
+filename = "sliceanddice-fabric-3.3.1+26.4.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/5a555cd606f7730fcfc268f3ae63f0a0f1817d6a9502961a481dae475f291720/pack-assets/sliceanddice-fabric-3.3.1%2B26.4.jar"
+hash-format = "sha256"
+hash = "adab788adc3995e7a0cc9b14dc5b7760e23104d307fb35522da7b9f0aa92a15f"
