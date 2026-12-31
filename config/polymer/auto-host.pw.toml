@@ -1,0 +1,8 @@
+name = "Polymer AutoHost (NoucSMP server)"
+filename = "auto-host.json"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/b9d32a9116c61f3d71403e9c1a1e7b931873200a07009995b87c5bf8ba78d4f6/server-config/polymer/auto-host.json"
+hash-format = "sha256"
+hash = "e9909e020d3892c68dd25aa36df10aa276859b69cf72ed7be32f142528a8ee98"

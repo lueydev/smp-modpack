@@ -1,0 +1,8 @@
+name = "True Ending by limesplatus (Nouc Fabric)"
+filename = "true-ending-1.1.4d-nouc-fabric-26.4.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/b9d32a9116c61f3d71403e9c1a1e7b931873200a07009995b87c5bf8ba78d4f6/pack-assets/true-ending-1.1.4d-nouc-fabric-26.4.jar"
+hash-format = "sha256"
+hash = "ba9ad82d8837ec7cbc5f6da106cd73f2ef594f5be9b64959c03992578ac2200b"

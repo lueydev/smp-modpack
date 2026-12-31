@@ -64,10 +64,7 @@ try {
     $config = Join-Path $stage 'config'
     New-Item -ItemType Directory -Path $config -Force | Out-Null
     Copy-Item -Path (Join-Path $repo 'server-config\*') -Destination $config -Recurse -Force
-    $world = Join-Path $stage 'world'
-    $ending = Join-Path $world 'datapacks\true-ending-1.1.4d-nouc-server.zip'
-    if (!(Test-Path -LiteralPath $ending -PathType Leaf)) { throw 'Missing True Ending server datapack.' }
-    Compress-Archive -Path @($mods,$config,$world) -DestinationPath $zip -ErrorAction Stop
+    Compress-Archive -Path @($mods,$config) -DestinationPath $zip -ErrorAction Stop
     Write-Host "OK: $($actual.Count) JARs. ZIP: $zip" -ForegroundColor Green
     Write-Host 'Review before deploying. No upload or Git push was performed.'
 } finally {

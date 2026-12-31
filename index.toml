@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "bbb2ab035386f9e8ebbcd478ab4f65fc4037d49e6b6ec519fae700d11c6d2c4a"
 
 [[files]]
+file = "config/polymer/auto-host.pw.toml"
+hash = "bcad97c4f084c3a732e1594c59173b74cdd5c26af458d36b6b58eb64a8e20304"
+metafile = true
+
+[[files]]
 file = "emotes/01-twerk.pw.toml"
 hash = "d06d7d337392c64f345ecf328c139e86904ec1587e46325822dfd05dc36e1a95"
 metafile = true
@@ -625,6 +630,11 @@ hash = "dd8925a07ed6fb993000e9023f25d2a5fbf3bdd64d037b3e5f3a45ef9c51068c"
 metafile = true
 
 [[files]]
+file = "mods/true-ending.pw.toml"
+hash = "b4752e025c4f06be431e04ad548349dd3a4e3ca9cc6d7abf7b9d4c8f62300ea2"
+metafile = true
+
+[[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "78ba137f63d2d1df30f9f0bad18eeed38af5990abc7dfcc9f24c13ad75493911"
 metafile = true
@@ -647,9 +657,4 @@ metafile = true
 [[files]]
 file = "resourcepacks/jermsyboys-vanilla-edits.pw.toml"
 hash = "30df2be339207c371af46a4b421a040828e38e29785dadeb74e1254fa7d412a4"
-metafile = true
-
-[[files]]
-file = "world/datapacks/true-ending.pw.toml"
-hash = "558d311a6f3d3cedb1f6c4fab9f41b9084dfa86dae73fd31c2eeacc71ead5d3c"
 metafile = true
