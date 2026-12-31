@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "bbb2ab035386f9e8ebbcd478ab4f65fc4037d49e6b6ec519fae700d11c6d2c4a"
+
+[[files]]
 file = "emotes/01-twerk.pw.toml"
 hash = "d06d7d337392c64f345ecf328c139e86904ec1587e46325822dfd05dc36e1a95"
 metafile = true
@@ -396,6 +400,11 @@ hash = "01392bba5b354d200aa7596c674c7f168df71327162f6511b8f4697e3e828157"
 metafile = true
 
 [[files]]
+file = "mods/gone-fishing.pw.toml"
+hash = "0789b6c71b12fc53c062af8841371ab2e52657dc6a1f248cb162a9b6bf800638"
+metafile = true
+
+[[files]]
 file = "mods/image2map.pw.toml"
 hash = "37034b05803a2f478c2253f0061e736d21dcc9cda7539057212e0cdc34f676a1"
 metafile = true
@@ -446,6 +455,21 @@ hash = "9d0c87702394ca6b7af55bef3dce758c1a607081ede60f10668aaf5cdd9d9c70"
 metafile = true
 
 [[files]]
+file = "mods/mcw-furniture.pw.toml"
+hash = "1de9ddecf3a85300dd4c0b0a26d6c5dfa715223c655713fd6e693142f46925b4"
+metafile = true
+
+[[files]]
+file = "mods/mcw-roofs.pw.toml"
+hash = "3d1c559c9f729a300fa0851ba9580fc452d84ec452b49a15c76daa599063e936"
+metafile = true
+
+[[files]]
+file = "mods/mcw-windows.pw.toml"
+hash = "7750ead914543966e46970a93632def9bcccaccc5475325b715c537178dca2fc"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "3657b03395479edb1d3a19f00c32adff3f8623a207d803d90f8a54b30266112b"
 metafile = true
@@ -483,6 +507,11 @@ metafile = true
 [[files]]
 file = "mods/no-dim.pw.toml"
 hash = "92a14e7c77793134b8978efddb8832be67dae64aed624f1b406840da1e017408"
+metafile = true
+
+[[files]]
+file = "mods/nouc-macaw.pw.toml"
+hash = "9f5596a087fa96d3072497ebadb29d5a0131900f1de50bb9c5a39b355c9b69b3"
 metafile = true
 
 [[files]]
@@ -618,4 +647,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/jermsyboys-vanilla-edits.pw.toml"
 hash = "30df2be339207c371af46a4b421a040828e38e29785dadeb74e1254fa7d412a4"
+metafile = true
+
+[[files]]
+file = "world/datapacks/true-ending.pw.toml"
+hash = "558d311a6f3d3cedb1f6c4fab9f41b9084dfa86dae73fd31c2eeacc71ead5d3c"
 metafile = true

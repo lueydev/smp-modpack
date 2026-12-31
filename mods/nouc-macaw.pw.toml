@@ -1,0 +1,8 @@
+name = "Nouc Macaw Compatibility"
+filename = "nouc-macaw-1.0.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/5df6c20ca4797397a6a97bcaf04d946567cf4765f7003a6f5dc2d23ebc890964/pack-assets/nouc-macaw-1.0.0%2B26.4.jar"
+hash-format = "sha256"
+hash = "8cf784c3850f1bfe869b7f57c427431241609e6d6c9d73333da926ec63e0dd9d"

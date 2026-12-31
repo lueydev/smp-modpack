@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "overrides": {
+    "mcwwindows": {
+      "depends": {
+        "minecraft": "26.4",
+        "fabric-api": "*",
+        "java": ">=25",
+        "fabricloader": ">=0.19.3"
+      }
+    },
+    "mcwroofs": {
+      "depends": {
+        "minecraft": "26.4",
+        "fabric-api": "*",
+        "java": ">=25",
+        "fabricloader": ">=0.19.3"
+      }
+    },
+    "mcwfurnitures": {
+      "depends": {
+        "minecraft": "26.4",
+        "fabric-api": "*",
+        "java": ">=25",
+        "fabricloader": ">=0.19.3"
+      }
+    }
+  }
+}

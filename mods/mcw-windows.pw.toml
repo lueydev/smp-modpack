@@ -1,0 +1,8 @@
+name = "Macaw's Windows"
+filename = "mcw-windows-2.4.3-mc26.3fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C7I0BCni/versions/djETsq5A/mcw-windows-2.4.3-mc26.3fabric.jar"
+hash-format = "sha512"
+hash = "1ae4d13bba825ddf3723963feb5cf310b7893ba25423b8457f830d3336b5bdddb48f883f0c0e01081c4bd6a639b602673342bdbe4e054f7bbb8f5adad728a262"

@@ -1,0 +1,13 @@
+name = "Gone Fishing!"
+filename = "go-fish-1.14.0+26.4-rc-2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/EAw8Gldo/versions/t1knAnVv/go-fish-1.14.0%2B26.4-rc-2.jar"
+hash-format = "sha512"
+hash = "fd256980b07a4a6e8fbaec367a6d488fbf438494b1802c652827694c295d052a20d7714a4bf8107be420e2b8b4714930f0ccc767e885e952cb08ce17ecde1905"
+
+[update]
+[update.modrinth]
+mod-id = "EAw8Gldo"
+version = "t1knAnVv"

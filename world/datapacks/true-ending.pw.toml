@@ -1,0 +1,8 @@
+name = "True Ending by limesplatus (server data)"
+filename = "true-ending-1.1.4d-nouc-server.zip"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/5df6c20ca4797397a6a97bcaf04d946567cf4765f7003a6f5dc2d23ebc890964/pack-assets/true-ending-1.1.4d-nouc-server.zip"
+hash-format = "sha256"
+hash = "f959af05a3babf96846a2a2eeb30e9e73dd052511db1dea53028330cf5a711f7"
