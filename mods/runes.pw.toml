@@ -1,0 +1,8 @@
+name = "Runes (Nouc 26.4 dev1)"
+filename = "runes-fabric-1.3.2+26.3-nouc264-dev.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/0835e6d87251c69ecc83e71dccb5e3656f840c6ae0c537f9e5b2025dfba5734e/pack-assets/runes-fabric-1.3.2%2B26.3-nouc264-dev.jar"
+hash-format = "sha256"
+hash = "6a025e4a4a2ed1f15bb9ae87c0bb93b47d85b9fa45520409b848f1d8333ceb10"

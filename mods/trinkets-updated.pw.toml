@@ -1,0 +1,13 @@
+name = "Trinkets Updated"
+filename = "trinkets-4.3.2+26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XaT8sLP6/versions/SpE3Elf2/trinkets-4.3.2%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "87d5ae3df58114b437a39be296efcde59deeb901264ff1ab1e6dad97ed2d50a3ea41886eea61651db609721c7f4438cc304f23904d215f26958b84eebf3e92f5"
+
+[update]
+[update.modrinth]
+mod-id = "XaT8sLP6"
+version = "SpE3Elf2"

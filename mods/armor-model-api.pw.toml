@@ -1,0 +1,8 @@
+name = "Armor Model API (Nouc 26.4 dev1)"
+filename = "armor_model_api-fabric-1.1.2+26.3-nouc264-dev.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/0835e6d87251c69ecc83e71dccb5e3656f840c6ae0c537f9e5b2025dfba5734e/pack-assets/armor_model_api-fabric-1.1.2%2B26.3-nouc264-dev.jar"
+hash-format = "sha256"
+hash = "21b8b58a173fdd6a499f7c9147147d3eeb591b0addaa6c3b994e4bab16dd69bb"

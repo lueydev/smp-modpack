@@ -265,6 +265,11 @@ hash = "537edd69daed92570b99b70bc5b75e93a9af7e72c902936b750291dc8b83495e"
 metafile = true
 
 [[files]]
+file = "mods/armor-model-api.pw.toml"
+hash = "dd728a86282e2cdeef5be54d6198a1f14a3924af9a5e4f29f521d9fd84a0ea0a"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
 metafile = true
@@ -282,6 +287,11 @@ metafile = true
 [[files]]
 file = "mods/chatanimation.pw.toml"
 hash = "314785100bd008beedf77a35de8631a34d34f7668d18635c0ce5bd82d07907ea"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
@@ -565,6 +575,11 @@ hash = "aa7fc13332bf86c18438618b6957254408a101a7e4a6e3306e3caf293e3f8f12"
 metafile = true
 
 [[files]]
+file = "mods/runes.pw.toml"
+hash = "996cc2707fc2ae005e1db0772ea81317818b8b5c188b0a001ec2efb67cb2fffb"
+metafile = true
+
+[[files]]
 file = "mods/servercore.pw.toml"
 hash = "65889a21a4bfb79c4c0a98f442477b9f27f8b8069adc751d3c2e1edddc0ff813"
 metafile = true
@@ -590,6 +605,16 @@ hash = "407e60e79ea2152ad93c6ac519d41b76f5363a86a6f6853dc2d5874411b86ca0"
 metafile = true
 
 [[files]]
+file = "mods/spell-engine.pw.toml"
+hash = "e8adecdf3fd07b8931385efaa75de53f50c4c75bd779fc0fc9cd89d96bc88d6d"
+metafile = true
+
+[[files]]
+file = "mods/spell-power.pw.toml"
+hash = "7f23e796e7ac1762c6828a8ef65801247bcf0dc924b0565490704290dfa9bbd8"
+metafile = true
+
+[[files]]
 file = "mods/stash-and-restock.pw.toml"
 hash = "074bfc2e3eb8145b0eeb5a4c495762eb74d7868e5a1462099115aae075296a10"
 metafile = true
@@ -597,6 +622,11 @@ metafile = true
 [[files]]
 file = "mods/steam-and-rails.pw.toml"
 hash = "db53703f1d4c3df9cf46f7e05c8b6ee1d1e7e667e5cac3673114243df6a2e147"
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "7323d30598747e1fc777ef7749942453924b1a20f7d83f8a1cfb920194c6b15d"
 metafile = true
 
 [[files]]
@@ -630,6 +660,11 @@ hash = "dd8925a07ed6fb993000e9023f25d2a5fbf3bdd64d037b3e5f3a45ef9c51068c"
 metafile = true
 
 [[files]]
+file = "mods/trinkets-updated.pw.toml"
+hash = "8b3ddfaf5a8abaa61ebdcd6e8758cbb17de7f0e2ec8078b10baef4802a2bdd02"
+metafile = true
+
+[[files]]
 file = "mods/true-ending.pw.toml"
 hash = "b4752e025c4f06be431e04ad548349dd3a4e3ca9cc6d7abf7b9d4c8f62300ea2"
 metafile = true
@@ -652,6 +687,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "f6fc8da5bc8cf36eeac51452267d8206d4e769011e67196cd050c7336b28e8d3"
+metafile = true
+
+[[files]]
+file = "mods/wizards.pw.toml"
+hash = "9a3417e670947efe2fd11e893c0fea509d8351e93a0093d92be992749ce15d65"
 metafile = true
 
 [[files]]

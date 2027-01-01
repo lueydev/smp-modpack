@@ -1,0 +1,8 @@
+name = "Spell Engine (Nouc 26.4 dev1)"
+filename = "spell_engine-fabric-1.10.9+26.3-nouc264-dev.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/0835e6d87251c69ecc83e71dccb5e3656f840c6ae0c537f9e5b2025dfba5734e/pack-assets/spell_engine-fabric-1.10.9%2B26.3-nouc264-dev.jar"
+hash-format = "sha256"
+hash = "b606bd86074a9227a20c0fb2403e50f04d452e09a5e4df9e2d899a28ef79ee47"
