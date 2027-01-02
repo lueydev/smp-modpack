@@ -15,3 +15,8 @@ Local compatibility changes for Fabric 26.4. Original assets and gameplay data a
 - [Bundle API](https://modrinth.com/mod/bundle-api/version/mQ3mo5tp) by TheRedBrain (MIT) is bundled inside Runes.
 
 [Compatibility sources](wizards-264-source/src) and [build script](wizards-264-source/rebuild.ps1). Place the four original JARs listed in [inputs.json](wizards-264-source/inputs.json) in a deps folder beside the script. Run ./rebuild.ps1 -Originals ./deps with PowerShell 7, JDK 25 and the Minecraft 26.4 client libraries, then ./verify.ps1. The Spell Engine modifications are provided under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html).
+
+## Construction Wand and ResourcePackCached · NoucSMP 26.4
+
+- [Construction Wand](https://github.com/Theta-Dev/ConstructionWand/releases/tag/1.20.2-2.12) by ThetaDev and the [Fabric adaptation](https://modrinth.com/mod/construction-wand-fabric/version/ACeVGDFX) by JongWasTaken (MIT). The Nouc port adapts rendering, networking, inventories, sounds, menus and Create compatibility, translates the UI and keeps the two-stick costs with spear-compatible recipes. [Port source and build instructions](Construction-Wand-26.4-projeto.zip).
+- [ResourcePackCached](https://github.com/Furq07/ResourcePackCached/tree/536e046ab6ac9840aa62a90c52ed16e8b9d59df8) by Furq (GPL-3.0-only). The client-only Nouc port updates the download callback and cache handling. [Corresponding source, license and build instructions](ResourcePackCached-26.4-fonte.zip).
