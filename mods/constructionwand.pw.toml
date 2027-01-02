@@ -1,0 +1,8 @@
+name = "Construction Wand (Nouc 26.4)"
+filename = "constructionwand-fabric-2.1.3+26.4.nouc.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/lueydev/smp-modpack/2bd752490e241f0dcc2622291a4cbb17335eeba2b9b7fb5ddc5c2f0735bbea3b/pack-assets/constructionwand-fabric-2.1.3%2B26.4.nouc.1.jar"
+hash-format = "sha256"
+hash = "8663886bd1f0ada00cead537194231e833d0795bc41e773c69b2aeb3dc751527"

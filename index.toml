@@ -305,6 +305,11 @@ hash = "7cc11b0f37971611be2cde18ca1cda955b49c4a57c37ccdbc99099df57db966f"
 metafile = true
 
 [[files]]
+file = "mods/constructionwand.pw.toml"
+hash = "23a9b0de9e670be14d845cf02d6ca7a67a487b7e11b4d7708cc849d23daeed2f"
+metafile = true
+
+[[files]]
 file = "mods/craftcorelib.pw.toml"
 hash = "65a7d3e0c108378d8b154ab13bdfaaeeb326270f2a311c73f6f64f298b09ed16"
 metafile = true
@@ -567,6 +572,11 @@ metafile = true
 [[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "239d419676063e3c82facfa9c4274585ced4e8369160804f5c78eb518694eb38"
+metafile = true
+
+[[files]]
+file = "mods/resourcepackcached.pw.toml"
+hash = "47fa109352c1c040a1062165626b0690aabfc1ddc404ba2100add0cec91124ba"
 metafile = true
 
 [[files]]
